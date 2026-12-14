@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "MTP-1302",
+    "brand": "Casio",
+    "price": 3250,
+    "category": "Klasik",
+    "description": "Günlük kullanıma uygun, şık ve sade tasarımlı kol saati.",
+    "image": "assets/images/casio_mtp.jpg"
+  },
+  {
+    "id": 2,
+    "name": "PRX",
+    "brand": "Tissot",
+    "price": 19500,
+    "category": "Klasik",
+    "description": "Modern ve klasik tasarımı bir araya getiren çelik kol saati.",
+    "image": "assets/images/tissot_prx.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Presage",
+    "brand": "Seiko",
+    "price": 24500,
+    "category": "Klasik",
+    "description": "Zarif kadran tasarımına sahip otomatik kol saati.",
+    "image": "assets/images/seiko_presage.jpg"
+  },
+  {
+    "id": 4,
+    "name": "G-Shock GA-2100",
+    "brand": "Casio",
+    "price": 6500,
+    "category": "Spor",
+    "description": "Darbelere dayanıklı, sportif tasarıma sahip kol saati.",
+    "image": "assets/images/casio_gshock.jpg"
+  },
+  {
+    "id": 5,
+    "name": "5 Sports",
+    "brand": "Seiko",
+    "price": 15500,
+    "category": "Spor",
+    "description": "Günlük ve sportif kullanıma uygun otomatik kol saati.",
+    "image": "assets/images/seiko_sports.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Promaster",
+    "brand": "Citizen",
+    "price": 18750,
+    "category": "Spor",
+    "description": "Dayanıklı yapısı ile öne çıkan sportif kol saati.",
+    "image": "assets/images/citizen_promaster.jpg"
+  },
+  {
+    "id": 7,
+    "name": "F-91W",
+    "brand": "Casio",
+    "price": 1250,
+    "category": "Dijital",
+    "description": "Hafif, sade ve kullanışlı dijital kol saati.",
+    "image": "assets/images/casio_f91w.jpg"
+  },
+  {
+    "id": 8,
+    "name": "A168",
+    "brand": "Casio",
+    "price": 2450,
+    "category": "Dijital",
+    "description": "Retro tasarıma ve dijital ekrana sahip kol saati.",
+    "image": "assets/images/casio_a168.jpg"
+  },
+  {
+    "id": 9,
+    "name": "T80",
+    "brand": "Timex",
+    "price": 3750,
+    "category": "Dijital",
+    "description": "Nostaljik tasarımı ile dikkat çeken dijital kol saati.",
+    "image": "assets/images/timex_t80.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Submariner",
+    "brand": "Rolex",
+    "price": 550000,
+    "category": "Lüks",
+    "description": "İkonik tasarıma sahip lüks dalış saati.",
+    "image": "assets/images/rolex_submariner.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Speedmaster",
+    "brand": "Omega",
+    "price": 320000,
+    "category": "Lüks",
+    "description": "Kronograf özelliği ile öne çıkan prestijli kol saati.",
+    "image": "assets/images/omega_speedmaster.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Carrera",
+    "brand": "TAG Heuer",
+    "price": 185000,
+    "category": "Lüks",
+    "description": "Motor sporlarından ilham alan şık ve lüks kol saati.",
+    "image": "assets/images/tagheuer_carrera.jpg"
+  }
+]
